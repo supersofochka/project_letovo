@@ -1,0 +1,4 @@
+# MediaPipe 0.10.21 is the last version with the mp.solutions.hands API used in main.py (Python 3.9-3.12);
+# it also installs OpenCV
+mediapipe==0.10.21
+numpy<2
