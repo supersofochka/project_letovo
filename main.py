@@ -1,6 +1,6 @@
 import mediapipe as mp
 import numpy as np
-from cv2 import cv2
+import cv2
 
 img1 = cv2.imread("scheme.png")
 cv2.imshow("Prompting", img1)
@@ -75,7 +75,7 @@ while cap.isOpened():
 
     cv2.putText(flippedRGB, 'Show one of 5 gestures (stone, table,', (10, 30), font, 1,
                 (255, 255, 255), 2, cv2.LINE_AA)
-    cv2.putText(flippedRGB, 'water, bird, table)', (350, 60), font, 1,
+    cv2.putText(flippedRGB, 'water, bird, gun)', (350, 60), font, 1,
                 (255, 255, 255), 2, cv2.LINE_AA)
     cv2.putText(flippedRGB, 'Program recognizes it', (10, 90), font, 1,
                 (255, 255, 255), 2, cv2.LINE_AA)
@@ -108,3 +108,5 @@ while cap.isOpened():
     cv2.imshow("Hands", res_image)
 
 handsDetector.close()
+cap.release()
+cv2.destroyAllWindows()
